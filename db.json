@@ -1,0 +1,426 @@
+{
+  "user": [
+    {
+      "id": "9fa7",
+      "role": "admin",
+      "username": "ahmed",
+      "email": "ahmedhossam1691977@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "0de7",
+      "role": "user",
+      "username": "omar",
+      "email": "ahmedhossam16919777@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": true,
+      "dataCreated": "2025-08-31T20:18:16.342Z",
+      "isBlocked": false
+    },
+    {
+      "id": "cb0c",
+      "role": "user",
+      "username": "Ahmed",
+      "email": "ahmedhossam16919778@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": false,
+      "dataCreated": "2025-09-03T09:50:05.588Z",
+      "isBlocked": false
+    },
+    {
+      "id": "6c4b",
+      "role": "user",
+      "username": "ahmed",
+      "email": "ahmedhossam16919787@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": false,
+      "dataCreated": "2025-09-07T13:37:00.486Z",
+      "isBlocked": false
+    },
+    {
+      "id": "4f62",
+      "role": "user",
+      "username": "asas",
+      "email": "ahmedhossam16919727@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": false,
+      "dataCreated": "2025-09-07T13:37:30.927Z",
+      "isBlocked": false
+    },
+    {
+      "id": "9804",
+      "role": "user",
+      "username": "Ahmed",
+      "email": "ahmedhossam16919797@gmail.com",
+      "password": "df8e7c6127e87fb73d95121c1d2928b743cab6296ba2fb77ff3a368c8f895c06",
+      "isActive": false,
+      "dataCreated": "2025-09-07T13:40:45.207Z",
+      "isBlocked": false
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "1d81",
+      "creatorId": "cb0c",
+      "campaignName": "Ahmed",
+      "description": "ssssssssssssss",
+      "goal": "4334",
+      "paymentReceived": 2050,
+      "deadline": "2025-09-15",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1756675651/Screenshot_2024-01-30_223532_ovwpei.png",
+      "isApproved": true,
+      "rewards": [
+        {
+          "id": 1,
+          "title": "Early Bird",
+          "amount": 50
+        },
+        {
+          "id": 2,
+          "title": "Supporter Pack",
+          "amount": 100
+        },
+        {
+          "id": 3,
+          "title": "VIP Access",
+          "amount": 250
+        }
+      ]
+    },
+    {
+      "id": "3ae9",
+      "creatorId": "0de7",
+      "campaignName": "asas",
+      "description": "aaaaaaaaaaaaaaa",
+      "goal": "2323",
+      "paymentReceived": 0,
+      "deadline": "2025-09-25",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757115215/Screenshot_2025-05-19_143627_hgbqas.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "52b0",
+      "creatorId": "0de7",
+      "campaignName": "sadas",
+      "description": "asasa",
+      "goal": "15000",
+      "paymentReceived": 0,
+      "deadline": "2025-09-26",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1756770739/Screenshot_185_wy2yb8.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "50d7",
+      "creatorId": "0de7",
+      "campaignName": "adfd",
+      "description": "jbjvbu",
+      "goal": "4545",
+      "paymentReceived": 0,
+      "deadline": "2025-09-20",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1756770979/Screenshot_2024-05-21_160352_friccx.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "de61",
+      "creatorId": "0de7",
+      "campaignName": "ahmed hssam",
+      "description": "dfgfd",
+      "goal": "5656",
+      "paymentReceived": 0,
+      "deadline": "2025-09-06",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1756771259/Screenshot_185_qiwbtl.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "3b65",
+      "creatorId": "0de7",
+      "campaignName": "ahmedhossam",
+      "description": "Ahmedhossamahmedmedo",
+      "goal": "50000",
+      "paymentReceived": 0,
+      "deadline": "2025-09-17",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757107931/Screenshot_2025-09-05_212359_lxeycq.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "7372",
+      "creatorId": "0de7",
+      "campaignName": "ahmed",
+      "description": "Ahmedhossamahmedmedo",
+      "goal": "50000",
+      "paymentReceived": 0,
+      "deadline": "2025-09-17",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757107519/Screenshot_2024-02-29_172716_pf2iik.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "1adc",
+      "creatorId": "0de7",
+      "campaignName": "ahmed",
+      "description": "Ahmedhossamahmedmedo",
+      "goal": "50000",
+      "paymentReceived": 0,
+      "deadline": "2025-09-17",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757107520/Screenshot_2024-02-29_172716_oompl9.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "2721",
+      "creatorId": "0de7",
+      "campaignName": "sadas",
+      "description": "Ahmedhossamahmedmedo",
+      "goal": "50000",
+      "paymentReceived": 0,
+      "deadline": "2025-09-17",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757107636/Screenshot_2024-01-31_160954_bwogya.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "54e4",
+      "creatorId": "0de7",
+      "campaignName": "asas",
+      "description": "aaaaaaaaaaaaaaa",
+      "goal": "2323",
+      "paymentReceived": 0,
+      "deadline": "2025-09-25",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757115215/Screenshot_2025-05-19_143627_qzb7uc.png",
+      "isApproved": true,
+      "rewards": []
+    },
+    {
+      "id": "e889",
+      "creatorId": "0de7",
+      "campaignName": "ahmedmedo",
+      "description": "asasa",
+      "goal": "3333",
+      "paymentReceived": 0,
+      "deadline": "2025-09-25",
+      "image": "https://res.cloudinary.com/ds7tnriwu/image/upload/v1757115769/Screenshot_2024-04-24_214632_rznpt4.png",
+      "isApproved": true,
+      "rewards": []
+    }
+  ],
+  "pledges": [
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    },
+    {
+      "id": "3e1a",
+      "name": "omar",
+      "campaignId": "1d81",
+      "userId": "0de7",
+      "rewardId": 3,
+      "amount": 250,
+      "date": "2025-09-07T22:00:46.786Z"
+    }
+  ]
+}
